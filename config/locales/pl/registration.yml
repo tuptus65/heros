@@ -3,6 +3,7 @@ pl:
     title: "Rejestracja"
     new:
       Register: "Zarejestruj się"
+      Login: "Login"
     confirmation:
       message: |
         Wyłaliśmy Ci e-mail z kodem potwierdzenia.

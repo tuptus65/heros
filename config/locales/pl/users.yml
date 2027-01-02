@@ -6,12 +6,11 @@ pl:
       user:
         name: "Login"
         email: "E-mail"
-        roles: "Uprawnienia"
-        roles_mask: "Uprawnienia"
-        avatar: "Awatar"
         password: "Hasło"
         password_confirmation: "Potwierdź hasło"
         created_at: "Utworzono"
+        confirmed_at: "Potwierdzono"
+        is_admin: "Admin"
   users:
     Update_password: "Zmień hasło"
     flash:
@@ -24,5 +23,3 @@ pl:
       title: "Nowy użytkownik"
     edit:
       title: "Edycja konta"
-    rights:
-      Rights_for: "Uprawnienia dla: %{resource}"

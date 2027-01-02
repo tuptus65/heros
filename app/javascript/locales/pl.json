@@ -21,14 +21,13 @@
           "parent": "Parent"
         },
         "user": {
-          "avatar": "Awatar",
+          "confirmed_at": "Potwierdzono",
           "created_at": "Utworzono",
           "email": "E-mail",
+          "is_admin": "Admin",
           "name": "Login",
           "password": "Hasło",
-          "password_confirmation": "Potwierdź hasło",
-          "roles": "Uprawnienia",
-          "roles_mask": "Uprawnienia"
+          "password_confirmation": "Potwierdź hasło"
         }
       },
       "errors": {
@@ -4522,6 +4521,7 @@
         "message": "Wyłaliśmy Ci e-mail z kodem potwierdzenia.\nSprawdź swoją skrzynkę.\n"
       },
       "new": {
+        "Login": "Login",
         "Register": "Zarejestruj się"
       },
       "title": "Rejestracja"
@@ -4568,9 +4568,6 @@
       },
       "new": {
         "title": "Nowy użytkownik"
-      },
-      "rights": {
-        "Rights_for": "Uprawnienia dla: %{resource}"
       }
     }
   }
